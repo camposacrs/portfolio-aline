@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ref-1",
+    "title": {
+      "pt-BR": "Dynamic prediction of paroxysmal atrial fibrillation onset using longitudinal sample entropy in joint models",
+      "en": "Dynamic prediction of paroxysmal atrial fibrillation onset using longitudinal sample entropy in joint models"
+    },
+    "citation": {
+      "pt-BR": "2026 · Ngo, Nicolas; Campos Reis de Souza, Aline; Giorgi, Roch. BMC Medical Research Methodology, 26, artigo 57 (2026).",
+      "en": "2026 · Ngo, Nicolas; Campos Reis de Souza, Aline; Giorgi, Roch. BMC Medical Research Methodology, 26, article 57 (2026)."
+    },
+    "links": [
+      {
+        "url": "https://doi.org/10.1186/s12874-026-02773-9",
+        "label": "DOI"
+      }
+    ]
+  },
+  {
+    "id": "ref-2",
+    "title": {
+      "pt-BR": "Método alternativo e sustentável para a realização de coloração bacteriana de Gram e Wirtz-Conklin: Relevância ambiental e econômica no ensino prático da microbiologia",
+      "en": "An alternative, sustainable method for Gram and Wirtz-Conklin bacterial staining: Environmental and economic relevance for practical microbiology teaching"
+    },
+    "citation": {
+      "pt-BR": "2021 · Reine, F. U. e colaboradores. Research, Society and Development, 10, e9510917585.",
+      "en": "2021 · Reine, F. U. and colleagues. Research, Society and Development, 10, e9510917585."
+    },
+    "links": []
+  },
+  {
+    "id": "ref-3",
+    "title": {
+      "pt-BR": "Estudo longitudinal em pesquisas em informática na educação",
+      "en": "Longitudinal studies in research on computing in education"
+    },
+    "citation": {
+      "pt-BR": "2020 · Souza, A. C. R.; Oliveira, W. L. Capítulo de livro, Sociedade Brasileira de Computação.",
+      "en": "2020 · Souza, A. C. R.; Oliveira, W. L. Book chapter, Brazilian Computer Society."
+    },
+    "links": [
+      {
+        "url": "https://ceie.sbc.org.br/metodologia/wp-content/uploads/2020/02/livro2_cap4.pdf",
+        "label": "PDF"
+      }
+    ]
+  }
+]

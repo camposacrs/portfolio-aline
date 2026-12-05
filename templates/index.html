@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="${locale}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aline Campos Reis de Souza</title>
+  <script>
+    try {
+      if (localStorage.getItem("aline-theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch { /* Storage can be disabled. */ }
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Merriweather&amp;display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/menu.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="brand" href="#inicio">Aline Souza</a>
+      <button type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+      <nav id="menu" aria-label="${sections_label}">$menu</nav>
+      <a class="language-switch" href="$other_page" lang="$other_lang" hreflang="$other_lang" aria-label="$switch_label">$switch_code</a>
+      <button class="theme-toggle" type="button" aria-label="${dark_mode}" aria-pressed="false" title="${dark_action}">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path class="moon" d="M20.7 14A8.8 8.8 0 0 1 10 3.3 8.8 8.8 0 1 0 20.7 14Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" aria-labelledby="biografia">
+      <div class="container profile">
+        <aside class="identity">
+          <img src="assets/aline-foto.webp" width="200" height="200" alt="${alt}">
+          <h2>Aline Campos Reis de Souza</h2>
+          <p>${role}</p>
+          <p>${fellowship}</p>
+          <p>${university}</p>
+          <a class="lattes" href="$lattes_url" aria-label="${lattes_label}">
+            <svg width="20" height="22" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 2.5h9l5 5v16H5z M14 2.5v5h5 M8.5 13h7 M8.5 17h5"/>
+            </svg>
+            ${lattes}
+          </a>
+        </aside>
+        <div>
+          <h1 id="biografia">${bio_title}</h1>
+          <p>${bio}</p>
+          <div class="details">
+            <div>
+              <h2>${interests}</h2>
+              <ul>
+                <li>${joint}</li>
+                <li>${survival}</li>
+                <li>${longitudinal}</li>
+                <li>${prediction}</li>
+                <li>${ml}</li>
+                <li>${cancer}</li>
+                <li>${net}</li>
+                <li>${computing}</li>
+              </ul>
+            </div>
+            <div>
+              <h2>${education}</h2>
+              <ul class="degrees">
+                <li>${postdoc}<small>${aix}</small></li>
+                <li>${phd}<small>${usp}</small></li>
+                <li>${msc}<small>${usp_ufscar}</small></li>
+                <li>${bsc}<small>${usp}</small></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    $sections
+  </main>
+  <footer>
+    <div class="container footer-row">
+      <p>© 2027 Aline. ${rights}</p>
+      <a class="back-to-top" href="#inicio" aria-label="${top}" title="${top}"></a>
+    </div>
+  </footer>
+</body>
+</html>

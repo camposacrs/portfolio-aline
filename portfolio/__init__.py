@@ -1,0 +1,1 @@
+"""Gerador do portfólio acadêmico."""
